@@ -1,0 +1,9 @@
+services:
+  sentinel:
+    container_name: techlion-digital
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8082:4000"
